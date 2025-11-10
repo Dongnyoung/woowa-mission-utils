@@ -1,0 +1,21 @@
+This project is based on the MIT-licensed project:
+
+  woowacourse-projects / mission-utils
+  https://github.com/woowacourse-projects/mission-utils
+
+Original Copyright (c) 2021 woowacourse-projects
+
+Modifications and extensions in this repository include:
+- Re-publishing for use via JitPack
+- Build configuration adjustments (Gradle toolchain + publishing)
+- Added extension utilities under camp.nextstep.edu.missionutils.ex:
+  · ConsoleEx (validated input prompt utilities)
+  · DateTimesEx (Clock injection for testable time handling)
+  · RandomsEx (weighted random, sample, random alphanumeric generation)
+
+All modifications in this repository:
+Copyright (c) 2025
+io.github.dongnyoung (Lee Dongnyoung)
+
+This project remains licensed under the MIT License.
+See LICENSE for details.
