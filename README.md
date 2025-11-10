@@ -2,7 +2,7 @@
 
 # woowa-mission-utils
 
-[![Release](https://jitpack.io/v/io.github.dongnyoung/woowa-mission-utils.svg)](https://jitpack.io/#io.github.dongnyoung/woowa-mission-utils)
+[![Release](https://jitpack.io/v/com.github.dongnyoung/woowa-mission-utils.svg)](https://jitpack.io/#com.github.dongnyoung/woowa-mission-utils)
 
 우아한테크코스 미션 전반에서 반복되는 공통 유틸리티(Console, Randoms, DateTimes)를  
 **재사용 가능하고 확장 가능한 형태로 정리한 라이브러리입니다.**
@@ -79,3 +79,5 @@ Randoms.pickUniqueNumbersInRange(1, 10, 5); // [1, 10, 7, 8, 5]
 Randoms.shuffle(Arrays.asList(1, 2, 3, 4, 5)); // [2, 4, 1, 3, 5]
 ```
 
+> This project extends woowacourse-projects/mission-utils (MIT).  
+> See NOTICE for details on modifications.
