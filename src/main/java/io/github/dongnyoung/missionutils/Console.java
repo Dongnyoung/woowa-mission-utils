@@ -12,6 +12,18 @@ public class Console {
         return getInstance().nextLine();
     }
 
+    public static void print(String message) {
+        System.out.println(message);
+    }
+
+    public static void println(String message) {
+        System.out.println(message);
+    }
+
+    public static void println() {
+        System.out.println();
+    }
+
     public static void close() {
         if (scanner != null) {
             scanner.close();
